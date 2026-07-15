@@ -2,5 +2,6 @@
   "id": "ledgerling",
   "displayName": "Ledgerling",
   "description": "A compact non-animal workflow guardian for source-of-truth checks, review loops, migration handoffs, and careful fixes.",
+  "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }

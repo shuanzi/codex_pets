@@ -1,0 +1,973 @@
+{
+  "ok": true,
+  "frames_root": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames",
+  "states": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22882,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22836,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22868,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22869,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22768,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22688,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20527,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20282,
+          "bbox": [
+            14,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18550,
+          "bbox": [
+            29,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19964,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20100,
+          "bbox": [
+            13,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18797,
+          "bbox": [
+            33,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20940,
+          "bbox": [
+            5,
+            6,
+            187,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19545,
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18736,
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18410,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18627,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19217,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19830,
+          "bbox": [
+            13,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18001,
+          "bbox": [
+            27,
+            5,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18073,
+          "bbox": [
+            28,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18372,
+          "bbox": [
+            32,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22617,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22775,
+          "bbox": [
+            9,
+            5,
+            182,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22578,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22549,
+          "bbox": [
+            17,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 24074,
+          "bbox": [
+            5,
+            8,
+            187,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20153,
+          "bbox": [
+            5,
+            10,
+            187,
+            198
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18058,
+          "bbox": [
+            5,
+            18,
+            187,
+            190
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16854,
+          "bbox": [
+            5,
+            17,
+            187,
+            190
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23312,
+          "bbox": [
+            15,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20110,
+          "bbox": [
+            30,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20843,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22663,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20843,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22663,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20843,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21466,
+          "bbox": [
+            29,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19660,
+          "bbox": [
+            32,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22788,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21842,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21919,
+          "bbox": [
+            14,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21732,
+          "bbox": [
+            5,
+            6,
+            187,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21660,
+          "bbox": [
+            14,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21856,
+          "bbox": [
+            24,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20159,
+          "bbox": [
+            28,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19875,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19697,
+          "bbox": [
+            31,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20628,
+          "bbox": [
+            25,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20207,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19882,
+          "bbox": [
+            29,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 23101,
+          "bbox": [
+            15,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21793,
+          "bbox": [
+            22,
+            5,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 22329,
+          "bbox": [
+            21,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20846,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21236,
+          "bbox": [
+            25,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19999,
+          "bbox": [
+            29,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    }
+  ]
+}

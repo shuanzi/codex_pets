@@ -1,0 +1,13 @@
+{
+  "visual_qa": "pass",
+  "reviewed_by": "independent-final-qa",
+  "qa_note": "Rows 6 and 7 now form distinct, coherent waiting and planted processing loops without regression, while identity, motion, direction, chroma, and structural gates remain acceptable.",
+  "repair_rows": [],
+  "repair_notes": [],
+  "accepted_warnings": [
+    "000 alpha-hole candidate is natural limb and body negative space with no visible interior seam",
+    "090 to 112.5 and 180 to 202.5 metric outliers are smooth perspective and pitch transitions without a visible snap",
+    "337.5 to 000 area ratio 1.26 is a mild silhouette-width change from occlusion and front exposure without a conspicuous seam or registration jump",
+    "intermediate blind ambiguities are accepted where labeled quadrant and ordered-loop continuity remain clear"
+  ]
+}

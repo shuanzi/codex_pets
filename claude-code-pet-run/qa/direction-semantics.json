@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "reviewed_by": ["look-row-9 isolated visual QA", "look-row-10 isolated visual QA", "final_repaired_visual_qa"],
+  "review_notes": "Cardinals are hard passes. The repaired final blind review leaves only 022.5 horizontal as ambiguous; labeled normal-size review confirms up-right and a coherent ordered loop.",
+  "directions": [
+    {"direction":"000","expected":"up","observed":"paired square eyes at top-center","verdict":"pass","reason":"clear up cardinal","horizontal_evidence":"centered","vertical_evidence":"eyes near top edge"},
+    {"direction":"022.5","expected":"up-right","observed":"eyes remain high and move one step right","verdict":"warning","reason":"labeled pose reads up-right; blind horizontal axis was ambiguous","horizontal_evidence":"small right shift from 000","vertical_evidence":"eyes remain high"},
+    {"direction":"045","expected":"up-right","observed":"eyes continue right with a small downward step","verdict":"pass","reason":"clear up-right quadrant","horizontal_evidence":"eyes on right half","vertical_evidence":"eyes above center"},
+    {"direction":"067.5","expected":"up-right","observed":"eyes progress smoothly farther right and down","verdict":"pass","reason":"continuous up-right pose","horizontal_evidence":"eyes near right side","vertical_evidence":"eyes still above center"},
+    {"direction":"090","expected":"right","observed":"eyes at screen-right and vertical center","verdict":"pass","reason":"clear right cardinal","horizontal_evidence":"eyes near right edge","vertical_evidence":"centered"},
+    {"direction":"112.5","expected":"down-right","observed":"eyes move down while staying right","verdict":"pass","reason":"labeled and blind review confirm down-right","horizontal_evidence":"eyes remain at right side","vertical_evidence":"small downward step from 090"},
+    {"direction":"135","expected":"down-right","observed":"eyes in lower-right panel","verdict":"pass","reason":"clear down-right quadrant","horizontal_evidence":"eyes on right half","vertical_evidence":"eyes below center"},
+    {"direction":"157.5","expected":"down-right","observed":"eyes near lower-right edge","verdict":"pass","reason":"coherent step before 180","horizontal_evidence":"eyes remain right","vertical_evidence":"eyes near bottom"},
+    {"direction":"180","expected":"down","observed":"paired square eyes at bottom-center","verdict":"pass","reason":"clear down cardinal","horizontal_evidence":"centered","vertical_evidence":"eyes near bottom edge"},
+    {"direction":"202.5","expected":"down-left","observed":"eyes move one step left and slightly up from bottom","verdict":"pass","reason":"clear down-left quadrant","horizontal_evidence":"eyes on left half","vertical_evidence":"eyes remain below center"},
+    {"direction":"225","expected":"down-left","observed":"eyes continue left and up","verdict":"pass","reason":"clear down-left quadrant","horizontal_evidence":"eyes left","vertical_evidence":"eyes below center"},
+    {"direction":"247.5","expected":"down-left","observed":"eyes near left center with remaining down component","verdict":"pass","reason":"labeled and blind review confirm down-left","horizontal_evidence":"eyes near left edge","vertical_evidence":"small down component remains"},
+    {"direction":"270","expected":"left","observed":"eyes at screen-left and vertical center","verdict":"pass","reason":"clear left cardinal","horizontal_evidence":"eyes near left edge","vertical_evidence":"centered"},
+    {"direction":"292.5","expected":"up-left","observed":"eyes move upward while staying left","verdict":"pass","reason":"clear up-left quadrant","horizontal_evidence":"eyes remain left","vertical_evidence":"eyes above center"},
+    {"direction":"315","expected":"up-left","observed":"eyes continue toward upper-left","verdict":"pass","reason":"clear up-left quadrant","horizontal_evidence":"eyes left","vertical_evidence":"eyes high"},
+    {"direction":"337.5","expected":"up-left","observed":"eyes high and slightly left","verdict":"pass","reason":"coherent step before 000","horizontal_evidence":"eyes remain slightly left","vertical_evidence":"eyes near top"}
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "pet_id": "claude-code-color",
   "display_name": "Claude Code",
-  "description": "\u7531\u6a59\u8272 Claude Code \u673a\u5668\u4eba\u5f62\u8c61\u5b75\u5316\u7684\u6781\u7b80\u3001\u673a\u7075\u3001\u53cb\u597d\u7684\u684c\u9762\u5ba0\u7269\u3002.",
+  "description": "\u7531\u6a59\u8272 Claude Code \u673a\u5668\u4eba\u5f62\u8c61\u5b75\u5316\u7684\u6781\u7b80\u3001\u673a\u7075\u3001\u53cb\u597d\u7684\u684c\u9762\u5ba0\u7269\u3002",
   "created_at": "2026-07-15T07:26:01.590849+00:00",
   "sprite_version_number": 2,
   "atlas": {

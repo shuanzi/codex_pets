@@ -1,0 +1,123 @@
+{
+  "pet_id": "ledgerling",
+  "display_name": "Ledgerling",
+  "installed_dir": "/Users/xiquandai/.codex/pets/ledgerling",
+  "outputs_dir": "/Users/xiquandai/Documents/code/codex_pats/ledgerling",
+  "updated_at": "2026-06-18T09:59:48.749943+00:00",
+  "visual_qa": "pass: non-animal upright workflow robot; no turtle/shell/tail/paws/nose/animal legs; no hand-held external props in waiting/running; failed row uses upright low-energy poses",
+  "validation": {
+    "ok": true,
+    "width": 1536,
+    "height": 1872,
+    "errors": [],
+    "warnings": []
+  },
+  "frame_review": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "rows": [
+      {
+        "state": "idle",
+        "frames": 6,
+        "method": "components"
+      },
+      {
+        "state": "running-right",
+        "frames": 8,
+        "method": "components"
+      },
+      {
+        "state": "running-left",
+        "frames": 8,
+        "method": "components"
+      },
+      {
+        "state": "waving",
+        "frames": 4,
+        "method": "components"
+      },
+      {
+        "state": "jumping",
+        "frames": 5,
+        "method": "components"
+      },
+      {
+        "state": "failed",
+        "frames": 8,
+        "method": "components"
+      },
+      {
+        "state": "waiting",
+        "frames": 6,
+        "method": "components"
+      },
+      {
+        "state": "running",
+        "frames": 6,
+        "method": "components"
+      },
+      {
+        "state": "review",
+        "frames": 6,
+        "method": "components"
+      }
+    ]
+  },
+  "notes": [
+    "Reworked from the earlier turtle-like read into a non-animal rounded toolbot.",
+    "Conservative deterministic rows were used for waiting, running, and failed to remove prop and shell-like silhouette risks."
+  ],
+  "source_jobs": [
+    {
+      "id": "base",
+      "status": "complete",
+      "qa_note": null
+    },
+    {
+      "id": "idle",
+      "status": "complete",
+      "qa_note": null
+    },
+    {
+      "id": "running-right",
+      "status": "complete",
+      "qa_note": null
+    },
+    {
+      "id": "running-left",
+      "status": "complete",
+      "qa_note": null
+    },
+    {
+      "id": "waving",
+      "status": "complete",
+      "qa_note": "candidate accepted for deterministic chroma extraction despite mild blue background nonuniformity"
+    },
+    {
+      "id": "jumping",
+      "status": "complete",
+      "qa_note": "candidate recovered from imagegen session record; accepted as exact 5-frame non-animal toolbot jump row despite blue background nonuniformity"
+    },
+    {
+      "id": "failed",
+      "status": "complete",
+      "qa_note": "deterministic derivation from accepted upright failed frames, excluding shell-like curled poses 3-5"
+    },
+    {
+      "id": "waiting",
+      "status": "complete",
+      "qa_note": "deterministic derivation from accepted empty-hand idle frames to remove all hand-held prop ambiguity"
+    },
+    {
+      "id": "running",
+      "status": "complete",
+      "qa_note": "deterministic derivation from accepted empty-hand idle/jumping frames to remove all hand-held prop ambiguity"
+    },
+    {
+      "id": "review",
+      "status": "complete",
+      "qa_note": "worker accepted exact 6-frame review row; non-animal checks pass; pure blue background; no text/UI/detached props"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade",
+  "spritesheet": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/final/spritesheet-extended.webp",
+  "validation": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/final/validation-extended.json",
+  "chroma_despill": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/look-directions.png",
+  "direction_semantics": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/direction-semantics.json",
+  "blind_direction_validation": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/direction-blind-validation.json",
+  "continuity": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/look-continuity.json",
+  "review": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/review.json",
+  "final_visual_qa": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/qa/final-visual-qa.json",
+  "package": "/Users/xiquandai/Documents/code/codex_pats/ledgerling",
+  "standard_repairs": [
+    "waiting",
+    "running"
+  ]
+}

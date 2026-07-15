@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run",
+  "spritesheet": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/final/spritesheet-extended.webp",
+  "validation": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/final/validation-extended.json",
+  "chroma_despill": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/look-directions.png",
+  "direction_semantics": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/direction-semantics.json",
+  "blind_direction_validation": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/direction-blind-validation.json",
+  "blind_review_resolution": null,
+  "continuity": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/look-continuity.json",
+  "review": "/Users/xiquandai/Documents/code/codex_pats/claude-code-pet-run/qa/review.json",
+  "package": "/Users/xiquandai/.codex/pets/claude-code-color"
+}

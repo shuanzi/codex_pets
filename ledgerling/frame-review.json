@@ -1,6 +1,17 @@
 {
   "ok": true,
-  "frames_root": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames",
+  "frames_root": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames",
+  "states": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
   "errors": [],
   "warnings": [],
   "rows": [
@@ -8,14 +19,14 @@
       "state": "idle",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22882,
@@ -26,11 +37,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 194
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22836,
@@ -41,11 +52,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 207
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22868,
@@ -56,11 +67,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 232
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22869,
@@ -71,11 +82,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 235
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22768,
@@ -86,11 +97,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 238
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/idle/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/idle/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22688,
@@ -101,7 +112,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 238
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -109,14 +120,14 @@
       "state": "running-right",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20527,
@@ -127,11 +138,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 331
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20282,
@@ -142,11 +153,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 296
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18550,
@@ -157,11 +168,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 233
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19964,
@@ -172,11 +183,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 258
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20100,
@@ -187,11 +198,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 286
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18797,
@@ -202,11 +213,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 246
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 6,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/06.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20940,
@@ -217,11 +228,11 @@
             202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 329
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 7,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-right/07.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-right/07.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19545,
@@ -232,7 +243,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 264
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -240,14 +251,14 @@
       "state": "running-left",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18736,
@@ -258,11 +269,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 231
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18410,
@@ -273,11 +284,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 230
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18627,
@@ -288,11 +299,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 232
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19217,
@@ -303,11 +314,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 217
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19830,
@@ -318,11 +329,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 284
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18001,
@@ -333,11 +344,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 208
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 6,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/06.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18073,
@@ -348,11 +359,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 221
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 7,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running-left/07.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running-left/07.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18372,
@@ -363,7 +374,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 225
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -371,14 +382,14 @@
       "state": "waving",
       "expected_frames": 4,
       "actual_frames": 4,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waving/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22617,
@@ -389,11 +400,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 176
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waving/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22775,
@@ -404,11 +415,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 174
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waving/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22578,
@@ -419,11 +430,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 183
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waving/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waving/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22549,
@@ -434,7 +445,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 177
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -442,14 +453,14 @@
       "state": "jumping",
       "expected_frames": 5,
       "actual_frames": 5,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/jumping/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 24074,
@@ -460,11 +471,11 @@
             200
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 228
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/jumping/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20153,
@@ -475,11 +486,11 @@
             198
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 190
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/jumping/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 18058,
@@ -490,11 +501,11 @@
             190
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 165
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/jumping/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 16854,
@@ -505,11 +516,11 @@
             190
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 138
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/jumping/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/jumping/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23312,
@@ -520,7 +531,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 263
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -528,14 +539,14 @@
       "state": "failed",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20110,
@@ -546,11 +557,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 280
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20843,
@@ -561,11 +572,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 282
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22663,
@@ -576,11 +587,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 323
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20843,
@@ -591,11 +602,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 282
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22663,
@@ -606,11 +617,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 323
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20843,
@@ -621,11 +632,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 282
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 6,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/06.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/06.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 21466,
@@ -636,11 +647,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 319
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 7,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/failed/07.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/failed/07.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19660,
@@ -651,7 +662,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 293
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -659,100 +670,100 @@
       "state": "waiting",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22882,
-          "bbox": [
-            18,
-            5,
-            174,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 194
-        },
-        {
-          "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22836,
-          "bbox": [
-            19,
-            6,
-            173,
-            204
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 207
-        },
-        {
-          "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22868,
+          "nontransparent_pixels": 22788,
           "bbox": [
             17,
             5,
-            174,
+            175,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 232
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21842,
+          "bbox": [
+            26,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21919,
+          "bbox": [
+            14,
+            5,
+            178,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22869,
+          "nontransparent_pixels": 21732,
           "bbox": [
-            18,
-            4,
-            174,
+            5,
+            6,
+            187,
             202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 235
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22768,
+          "nontransparent_pixels": 21660,
           "bbox": [
-            18,
+            14,
             5,
-            174,
+            178,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 238
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/waiting/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/waiting/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22688,
+          "nontransparent_pixels": 21856,
           "bbox": [
-            18,
-            6,
-            173,
-            204
+            24,
+            5,
+            167,
+            203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 238
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -760,100 +771,100 @@
       "state": "running",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22882,
+          "nontransparent_pixels": 20159,
           "bbox": [
-            18,
+            28,
             5,
-            174,
+            163,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 194
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20153,
+          "nontransparent_pixels": 19875,
           "bbox": [
+            30,
             5,
-            8,
-            187,
-            196
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 190
-        },
-        {
-          "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 18058,
-          "bbox": [
-            5,
-            14,
-            187,
-            186
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 165
-        },
-        {
-          "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 16854,
-          "bbox": [
-            5,
-            15,
-            187,
-            188
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 138
-        },
-        {
-          "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 22869,
-          "bbox": [
-            18,
-            5,
-            174,
+            162,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 235
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19697,
+          "bbox": [
+            31,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20628,
+          "bbox": [
+            25,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20207,
+          "bbox": [
+            27,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/running/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/running/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20153,
+          "nontransparent_pixels": 19882,
           "bbox": [
+            29,
             5,
-            8,
-            187,
-            196
+            163,
+            203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 190
+          "chroma_adjacent_pixels": 0
         }
       ]
     },
@@ -861,14 +872,14 @@
       "state": "review",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": null,
       "ok": true,
       "errors": [],
       "warnings": [],
       "frames": [
         {
           "index": 0,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/00.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/00.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 23101,
@@ -879,11 +890,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 82
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 1,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/01.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/01.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 21793,
@@ -894,11 +905,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 65
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/02.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/02.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 22329,
@@ -909,11 +920,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 102
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/03.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/03.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 20846,
@@ -924,11 +935,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 45
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/04.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/04.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 21236,
@@ -939,11 +950,11 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 62
+          "chroma_adjacent_pixels": 0
         },
         {
           "index": 5,
-          "file": "/Users/xiquandai/Documents/Codex/2026-06-17/hatch-pet-users-xiquandai-codex-skills/work/ledgerling-nonanimal-run/frames/review/05.png",
+          "file": "/Users/xiquandai/Documents/code/codex_pats/ledgerling-v2-upgrade/rebuild-frames/review/05.png",
           "width": 192,
           "height": 208,
           "nontransparent_pixels": 19999,
@@ -954,7 +965,7 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 53
+          "chroma_adjacent_pixels": 0
         }
       ]
     }
